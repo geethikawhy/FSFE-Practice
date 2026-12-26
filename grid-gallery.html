@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid Practice</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f4f6f8;
+      padding: 40px;
+    }
+    .grid {
+      display: grid;
+      /* Automatically wraps cards onto new rows when screen narrows */
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid #dce3ea;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+    }
+    .tag {
+      align-self: flex-start;
+      background: #ebedfe;
+      color: #384fb8;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    button {
+      margin-top: 16px;
+      padding: 8px;
+      background: #384fb8;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <span class="tag">HTML</span>
+        <h3>Semantic Tags</h3>
+        <p>Structure pages using header, main, article, and footer.</p>
+      </div>
+      <button>Start Module</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <span class="tag">CSS</span>
+        <h3>Grid & Flexbox</h3>
+        <p>Build responsive two-dimensional and one-dimensional layouts.</p>
+      </div>
+      <button>Start Module</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <span class="tag">JS</span>
+        <h3>Event Listeners</h3>
+        <p>React to clicks, keyboard inputs, and form submissions.</p>
+      </div>
+      <button>Start Module</button>
+    </div>
+  </div>
+
+</body>
+</html>
